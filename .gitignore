@@ -1,0 +1,6 @@
+*/*.hi
+*/*.o
+
+# exec
+part1
+part2
